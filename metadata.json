@@ -1,0 +1,6 @@
+{
+  "name": "CampusCare – Penjadwalan Konseling Mahasiswa",
+  "description": "Platform web layanan dukungan kesehatan mental mahasiswa CampusCare untuk penjadwalan sesi konseling (Use Case FR-04).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
